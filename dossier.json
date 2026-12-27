@@ -1,0 +1,10 @@
+{
+  "competition": "u-luna-dev-one-polite-rule-for-the-office-microwave-8f0b5816",
+  "title": "Fish & Cinnamon Roll Pairing",
+  "entry_txt": "If you microwave fish, please warm a cinnamon roll right after so the whole office can spend the afternoon happily confused.",
+  "chars": 124,
+  "bytes": 124,
+  "files": {
+    "main.ts": "Writes the single-line polite office microwave rule to /output/entry.txt (or OUTPUT_DIR) after validating UTF-8 length 1..160 and single-line format."
+  }
+}
